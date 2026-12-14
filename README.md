@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/honeysharma2008/LeetCode/tree/master/0029-divide-two-integers) |
+| [0043-multiply-strings](https://github.com/honeysharma2008/LeetCode/tree/master/0043-multiply-strings) |
 | [0258-add-digits](https://github.com/honeysharma2008/LeetCode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/honeysharma2008/LeetCode/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/honeysharma2008/LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -26,12 +27,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/honeysharma2008/LeetCode/tree/master/0043-multiply-strings) |
 | [0344-reverse-string](https://github.com/honeysharma2008/LeetCode/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/honeysharma2008/LeetCode/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/honeysharma2008/LeetCode/tree/master/0709-to-lower-case) |
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/honeysharma2008/LeetCode/tree/master/0043-multiply-strings) |
 | [0258-add-digits](https://github.com/honeysharma2008/LeetCode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/honeysharma2008/LeetCode/tree/master/0412-fizz-buzz) |
 ## Two Pointers
